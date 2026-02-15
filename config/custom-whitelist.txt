@@ -1,0 +1,16 @@
+# Custom IP Whitelist
+# 
+# Add your trusted IP addresses here (one per line)
+# Supports both single IPs (/32) and CIDR subnets
+#
+# Lines starting with # are comments and will be ignored
+#
+# ============================================
+# Examples:
+# ============================================
+#
+# Single IP address:
+# 203.0.113.10/32
+#
+# IP subnet:
+# 198.51.100.0/24
